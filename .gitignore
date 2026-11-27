@@ -1,0 +1,55 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Vector database and generated caches
+chroma_db/
+rerank_cache/
+
+# Generated output
+output/
+evaluation/reports/
+
+# Temporary files
+temp_test_run_data.json
+*.log
+*.tmp
+
+# Telemetry
+.deep*telemetry*.txt
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project archives
+*.zip
+
+# Local test and source documents
+airline_case_study.pdf
+Meridian_Air_Synthetic_Data_Pack.pdf
+poison_test.pdf
+poison_test.txt
+
+# Vector databases
+chroma*/
+*.sqlite3
+
+# Generated evaluation results
+evaluation/evaluation_results*.json
+evaluation/*results*.json
